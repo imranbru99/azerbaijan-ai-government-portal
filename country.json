@@ -1,0 +1,1154 @@
+{
+  "name": "Azerbaijan",
+  "slug": "azerbaijan",
+  "iso2": "AZ",
+  "accent": "#00B5E2",
+  "capital": "Baku",
+  "officialName": "Republic of Azerbaijan",
+  "tagline": "Baku files through ASAN xidmət, from the identity card to the digital development ministry",
+  "population": "~10.2 million (2025 estimate)",
+  "departmentsOnline": 17,
+  "languages": [
+    "Azerbaijani"
+  ],
+  "heroVariant": "banner",
+  "valueProps": [
+    "ASAN xidmət is the counter residents actually walk into",
+    "Defence industry is a separate ministry from defence",
+    "Economic regions and rayons, including Nakhchivan, are the map"
+  ],
+  "priorityServices": [
+    "ministry-of-healthcare",
+    "ministry-of-science-and-education",
+    "ministry-of-finance",
+    "ministry-of-internal-affairs",
+    "ministry-of-digital-development-and-transport",
+    "ministry-of-labour-and-social-protection-of-the-population"
+  ],
+  "nationalFocus": "Aliyev cabinet services via ASAN xidmət in Baku: the identity card, healthcare, and digital development.",
+  "geo": {
+    "levels": [
+      "Economic region",
+      "Rayon",
+      "Settlement"
+    ],
+    "regions": [
+      {
+        "name": "Baku",
+        "districts": [
+          {
+            "name": "Nasimi",
+            "areas": [
+              "Nasimi",
+              "Yasamal"
+            ]
+          },
+          {
+            "name": "Yasamal",
+            "areas": [
+              "Yasamal",
+              "Nasimi"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Absheron-Khizi",
+        "districts": [
+          {
+            "name": "Absheron",
+            "areas": [
+              "Absheron",
+              "Khizi"
+            ]
+          },
+          {
+            "name": "Khizi",
+            "areas": [
+              "Khizi",
+              "Absheron"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Ganja-Dashkasan",
+        "districts": [
+          {
+            "name": "Ganja",
+            "areas": [
+              "Ganja",
+              "Dashkasan"
+            ]
+          },
+          {
+            "name": "Dashkasan",
+            "areas": [
+              "Dashkasan",
+              "Ganja"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Shaki-Zagatala",
+        "districts": [
+          {
+            "name": "Shaki",
+            "areas": [
+              "Shaki",
+              "Zagatala"
+            ]
+          },
+          {
+            "name": "Zagatala",
+            "areas": [
+              "Zagatala",
+              "Shaki"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Lankaran-Astara",
+        "districts": [
+          {
+            "name": "Lankaran",
+            "areas": [
+              "Lankaran",
+              "Astara"
+            ]
+          },
+          {
+            "name": "Astara",
+            "areas": [
+              "Astara",
+              "Lankaran"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Guba-Khachmaz",
+        "districts": [
+          {
+            "name": "Guba",
+            "areas": [
+              "Guba",
+              "Khachmaz"
+            ]
+          },
+          {
+            "name": "Khachmaz",
+            "areas": [
+              "Khachmaz",
+              "Guba"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Central Aran",
+        "districts": [
+          {
+            "name": "Yevlakh",
+            "areas": [
+              "Yevlakh",
+              "Mingachevir"
+            ]
+          },
+          {
+            "name": "Mingachevir",
+            "areas": [
+              "Mingachevir",
+              "Yevlakh"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Mil-Mughan",
+        "districts": [
+          {
+            "name": "Imishli",
+            "areas": [
+              "Imishli",
+              "Saatli"
+            ]
+          },
+          {
+            "name": "Saatli",
+            "areas": [
+              "Saatli",
+              "Imishli"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Shirvan-Salyan",
+        "districts": [
+          {
+            "name": "Shirvan",
+            "areas": [
+              "Shirvan",
+              "Salyan"
+            ]
+          },
+          {
+            "name": "Salyan",
+            "areas": [
+              "Salyan",
+              "Shirvan"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Mountainous Shirvan",
+        "districts": [
+          {
+            "name": "Shamakhi",
+            "areas": [
+              "Shamakhi",
+              "Ismayilli"
+            ]
+          },
+          {
+            "name": "Ismayilli",
+            "areas": [
+              "Ismayilli",
+              "Shamakhi"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Gazakh-Tovuz",
+        "districts": [
+          {
+            "name": "Gazakh",
+            "areas": [
+              "Gazakh",
+              "Tovuz"
+            ]
+          },
+          {
+            "name": "Tovuz",
+            "areas": [
+              "Tovuz",
+              "Gazakh"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Karabakh",
+        "districts": [
+          {
+            "name": "Khankendi",
+            "areas": [
+              "Khankendi",
+              "Aghdam"
+            ]
+          },
+          {
+            "name": "Aghdam",
+            "areas": [
+              "Aghdam",
+              "Khankendi"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "East Zangezur",
+        "districts": [
+          {
+            "name": "Lachin",
+            "areas": [
+              "Lachin",
+              "Zangilan"
+            ]
+          },
+          {
+            "name": "Zangilan",
+            "areas": [
+              "Zangilan",
+              "Lachin"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Nakhchivan",
+        "districts": [
+          {
+            "name": "Nakhchivan",
+            "areas": [
+              "Nakhchivan",
+              "Ordubad"
+            ]
+          },
+          {
+            "name": "Ordubad",
+            "areas": [
+              "Ordubad",
+              "Nakhchivan"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Presidential republic. The president is head of state and appoints the prime minister and the Cabinet of Ministers, which the Milli Majlis confirms.",
+  "executive": "Verified 2 December 2026: President Ilham Aliyev; Prime Minister Ali Asadov. The cabinet includes a ministry of digital development and transport and a separate defence-industry ministry.",
+  "repoDescription": "Azerbaijan portal for the Aliyev cabinet in Baku: ASAN xidmət, the şəxsiyyət vəsiqəsi, and the digital development ministry. By Imran Ahmed.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Cabinet_of_Azerbaijan",
+    "https://en.wikipedia.org/wiki/List_of_current_heads_of_state_and_government"
+  ],
+  "ministries": [
+    {
+      "slug": "ministry-of-healthcare",
+      "name": "Ministry of Healthcare",
+      "description": "The Ministry of Healthcare runs public hospitals and the compulsory health insurance papers residents open with the identity card, often at an ASAN centre.",
+      "icon": "HeartPulse",
+      "accent": "#0F766E",
+      "services": [
+        {
+          "name": "Compulsory health insurance",
+          "description": "Compulsory health insurance is filed with Ministry of Healthcare. The Ministry of Healthcare runs public hospitals and the compulsory health insurance papers residents open with the identity card, often at an ASAN centre."
+        },
+        {
+          "name": "Hospital referral",
+          "description": "Hospital referral is filed with Ministry of Healthcare. The Ministry of Healthcare runs public hospitals and the compulsory health insurance papers residents open with the identity card, often at an ASAN centre."
+        },
+        {
+          "name": "Vaccination certificate",
+          "description": "Vaccination certificate is filed with Ministry of Healthcare. The Ministry of Healthcare runs public hospitals and the compulsory health insurance papers residents open with the identity card, often at an ASAN centre."
+        }
+      ],
+      "commonIssues": [
+        "The şəxsiyyət vəsiqəsi spelling does not match the Compulsory health insurance file, so Ministry of Healthcare sends the applicant back.",
+        "Hospital referral slots in Baku fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Vaccination certificate was issued without the stamp Ministry of Healthcare requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original şəxsiyyət vəsiqəsi. Ministry of Healthcare will not open a Compulsory health insurance file from a phone photo alone.",
+        "Keep the stamped receipt for Hospital referral with the şəxsiyyət vəsiqəsi until Ministry of Healthcare marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Compulsory health insurance",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Compulsory health insurance",
+              "body": "The Ministry of Healthcare runs public hospitals and the compulsory health insurance papers residents open with the identity card, often at an ASAN centre. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the şəxsiyyət vəsiqəsi to the form",
+              "body": "The name and number on the şəxsiyyət vəsiqəsi must match the Compulsory health insurance form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Compulsory health insurance receipt before you leave Baku. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "ministry-of-science-and-education",
+      "name": "Ministry of Science and Education",
+      "description": "Science and education are one ministry, covering schools and universities. It is the education desk of the cabinet.",
+      "icon": "GraduationCap",
+      "accent": "#1D4ED8",
+      "services": [
+        {
+          "name": "School enrolment",
+          "description": "School enrolment is filed with Ministry of Science and Education. Science and education are one ministry, covering schools and universities. It is the education desk of the cabinet."
+        },
+        {
+          "name": "University admission",
+          "description": "University admission is filed with Ministry of Science and Education. Science and education are one ministry, covering schools and universities. It is the education desk of the cabinet."
+        },
+        {
+          "name": "Diploma recognition",
+          "description": "Diploma recognition is filed with Ministry of Science and Education. Science and education are one ministry, covering schools and universities. It is the education desk of the cabinet."
+        }
+      ],
+      "commonIssues": [
+        "The şəxsiyyət vəsiqəsi spelling does not match the School enrolment file, so Ministry of Science and Education sends the applicant back.",
+        "University admission slots in Baku fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Diploma recognition was issued without the stamp Ministry of Science and Education requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original şəxsiyyət vəsiqəsi. Ministry of Science and Education will not open a School enrolment file from a phone photo alone.",
+        "Keep the stamped receipt for University admission with the şəxsiyyət vəsiqəsi until Ministry of Science and Education marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File School enrolment",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for School enrolment",
+              "body": "Science and education are one ministry, covering schools and universities. It is the education desk of the cabinet. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the şəxsiyyət vəsiqəsi to the form",
+              "body": "The name and number on the şəxsiyyət vəsiqəsi must match the School enrolment form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the School enrolment receipt before you leave Baku. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "ministry-of-finance",
+      "name": "Ministry of Finance",
+      "description": "Finance and the State Tax Service collect taxes. Customs is coordinated with the economy and tax desks residents meet at ASAN.",
+      "icon": "Banknote",
+      "accent": "#B45309",
+      "services": [
+        {
+          "name": "Taxpayer ID",
+          "description": "Taxpayer ID is filed with Ministry of Finance. Finance and the State Tax Service collect taxes. Customs is coordinated with the economy and tax desks residents meet at ASAN."
+        },
+        {
+          "name": "Tax return",
+          "description": "Tax return is filed with Ministry of Finance. Finance and the State Tax Service collect taxes. Customs is coordinated with the economy and tax desks residents meet at ASAN."
+        },
+        {
+          "name": "Customs declaration",
+          "description": "Customs declaration is filed with Ministry of Finance. Finance and the State Tax Service collect taxes. Customs is coordinated with the economy and tax desks residents meet at ASAN."
+        }
+      ],
+      "commonIssues": [
+        "The şəxsiyyət vəsiqəsi spelling does not match the Taxpayer ID file, so Ministry of Finance sends the applicant back.",
+        "Tax return slots in Baku fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Customs declaration was issued without the stamp Ministry of Finance requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original şəxsiyyət vəsiqəsi. Ministry of Finance will not open a Taxpayer ID file from a phone photo alone.",
+        "Keep the stamped receipt for Tax return with the şəxsiyyət vəsiqəsi until Ministry of Finance marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Taxpayer ID",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Taxpayer ID",
+              "body": "Finance and the State Tax Service collect taxes. Customs is coordinated with the economy and tax desks residents meet at ASAN. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the şəxsiyyət vəsiqəsi to the form",
+              "body": "The name and number on the şəxsiyyət vəsiqəsi must match the Taxpayer ID form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Taxpayer ID receipt before you leave Baku. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-internal-affairs",
+      "name": "Ministry of Internal Affairs",
+      "description": "Internal affairs issues the şəxsiyyət vəsiqəsi and passports and runs the police clearance.",
+      "icon": "Shield",
+      "accent": "#7F1D1D",
+      "services": [
+        {
+          "name": "Identity card",
+          "description": "Identity card is filed with Ministry of Internal Affairs. Internal affairs issues the şəxsiyyət vəsiqəsi and passports and runs the police clearance."
+        },
+        {
+          "name": "Passport",
+          "description": "Passport is filed with Ministry of Internal Affairs. Internal affairs issues the şəxsiyyət vəsiqəsi and passports and runs the police clearance."
+        },
+        {
+          "name": "Police clearance",
+          "description": "Police clearance is filed with Ministry of Internal Affairs. Internal affairs issues the şəxsiyyət vəsiqəsi and passports and runs the police clearance."
+        }
+      ],
+      "commonIssues": [
+        "The şəxsiyyət vəsiqəsi spelling does not match the Identity card file, so Ministry of Internal Affairs sends the applicant back.",
+        "Passport slots in Baku fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Police clearance was issued without the stamp Ministry of Internal Affairs requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original şəxsiyyət vəsiqəsi. Ministry of Internal Affairs will not open a Identity card file from a phone photo alone.",
+        "Keep the stamped receipt for Passport with the şəxsiyyət vəsiqəsi until Ministry of Internal Affairs marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Identity card",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Identity card",
+              "body": "Internal affairs issues the şəxsiyyət vəsiqəsi and passports and runs the police clearance. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the şəxsiyyət vəsiqəsi to the form",
+              "body": "The name and number on the şəxsiyyət vəsiqəsi must match the Identity card form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Identity card receipt before you leave Baku. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-digital-development-and-transport",
+      "name": "Ministry of Digital Development and Transport",
+      "description": "Digital development and transport are one ministry, covering ASAN digital services, roads, and communications licensing.",
+      "icon": "Bus",
+      "accent": "#0369A1",
+      "services": [
+        {
+          "name": "ASAN appointment",
+          "description": "ASAN appointment is filed with Ministry of Digital Development and Transport. Digital development and transport are one ministry, covering ASAN digital services, roads, and communications licensing."
+        },
+        {
+          "name": "Driving licence",
+          "description": "Driving licence is filed with Ministry of Digital Development and Transport. Digital development and transport are one ministry, covering ASAN digital services, roads, and communications licensing."
+        },
+        {
+          "name": "Telecom licence query",
+          "description": "Telecom licence query is filed with Ministry of Digital Development and Transport. Digital development and transport are one ministry, covering ASAN digital services, roads, and communications licensing."
+        }
+      ],
+      "commonIssues": [
+        "The şəxsiyyət vəsiqəsi spelling does not match the ASAN appointment file, so Ministry of Digital Development and Transport sends the applicant back.",
+        "Driving licence slots in Baku fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Telecom licence query was issued without the stamp Ministry of Digital Development and Transport requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original şəxsiyyət vəsiqəsi. Ministry of Digital Development and Transport will not open a ASAN appointment file from a phone photo alone.",
+        "Keep the stamped receipt for Driving licence with the şəxsiyyət vəsiqəsi until Ministry of Digital Development and Transport marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File ASAN appointment",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for ASAN appointment",
+              "body": "Digital development and transport are one ministry, covering ASAN digital services, roads, and communications licensing. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the şəxsiyyət vəsiqəsi to the form",
+              "body": "The name and number on the şəxsiyyət vəsiqəsi must match the ASAN appointment form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the ASAN appointment receipt before you leave Baku. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-labour-and-social-protection-of-the-population",
+      "name": "Ministry of Labour and Social Protection of the Population",
+      "description": "Labour and social protection run pensions, disability, and employment programmes.",
+      "icon": "HandHeart",
+      "accent": "#9D174D",
+      "services": [
+        {
+          "name": "Pension file",
+          "description": "Pension file is filed with Ministry of Labour and Social Protection of the Population. Labour and social protection run pensions, disability, and employment programmes."
+        },
+        {
+          "name": "Disability assessment",
+          "description": "Disability assessment is filed with Ministry of Labour and Social Protection of the Population. Labour and social protection run pensions, disability, and employment programmes."
+        },
+        {
+          "name": "Employment contract registration",
+          "description": "Employment contract registration is filed with Ministry of Labour and Social Protection of the Population. Labour and social protection run pensions, disability, and employment programmes."
+        }
+      ],
+      "commonIssues": [
+        "The şəxsiyyət vəsiqəsi spelling does not match the Pension file file, so Ministry of Labour and Social Protection of the Population sends the applicant back.",
+        "Disability assessment slots in Baku fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Employment contract registration was issued without the stamp Ministry of Labour and Social Protection of the Population requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original şəxsiyyət vəsiqəsi. Ministry of Labour and Social Protection of the Population will not open a Pension file file from a phone photo alone.",
+        "Keep the stamped receipt for Disability assessment with the şəxsiyyət vəsiqəsi until Ministry of Labour and Social Protection of the Population marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Pension file",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Pension file",
+              "body": "Labour and social protection run pensions, disability, and employment programmes. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the şəxsiyyət vəsiqəsi to the form",
+              "body": "The name and number on the şəxsiyyət vəsiqəsi must match the Pension file form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Pension file receipt before you leave Baku. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-economy",
+      "name": "Ministry of Economy",
+      "description": "The economy ministry licenses businesses. Tax collection itself stays with finance and the tax service.",
+      "icon": "Briefcase",
+      "accent": "#9A3412",
+      "services": [
+        {
+          "name": "Business registration",
+          "description": "Business registration is filed with Ministry of Economy. The economy ministry licenses businesses. Tax collection itself stays with finance and the tax service."
+        },
+        {
+          "name": "Investment certificate",
+          "description": "Investment certificate is filed with Ministry of Economy. The economy ministry licenses businesses. Tax collection itself stays with finance and the tax service."
+        },
+        {
+          "name": "Licence extract",
+          "description": "Licence extract is filed with Ministry of Economy. The economy ministry licenses businesses. Tax collection itself stays with finance and the tax service."
+        }
+      ],
+      "commonIssues": [
+        "The şəxsiyyət vəsiqəsi spelling does not match the Business registration file, so Ministry of Economy sends the applicant back.",
+        "Investment certificate slots in Baku fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Licence extract was issued without the stamp Ministry of Economy requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original şəxsiyyət vəsiqəsi. Ministry of Economy will not open a Business registration file from a phone photo alone.",
+        "Keep the stamped receipt for Investment certificate with the şəxsiyyət vəsiqəsi until Ministry of Economy marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Business registration",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Business registration",
+              "body": "The economy ministry licenses businesses. Tax collection itself stays with finance and the tax service. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the şəxsiyyət vəsiqəsi to the form",
+              "body": "The name and number on the şəxsiyyət vəsiqəsi must match the Business registration form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Business registration receipt before you leave Baku. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-energy",
+      "name": "Ministry of Energy",
+      "description": "Energy covers electricity and gas contracts for households and the state energy companies.",
+      "icon": "Zap",
+      "accent": "#A16207",
+      "services": [
+        {
+          "name": "Electricity contract",
+          "description": "Electricity contract is filed with Ministry of Energy. Energy covers electricity and gas contracts for households and the state energy companies."
+        },
+        {
+          "name": "Gas connection",
+          "description": "Gas connection is filed with Ministry of Energy. Energy covers electricity and gas contracts for households and the state energy companies."
+        },
+        {
+          "name": "Outage complaint",
+          "description": "Outage complaint is filed with Ministry of Energy. Energy covers electricity and gas contracts for households and the state energy companies."
+        }
+      ],
+      "commonIssues": [
+        "The şəxsiyyət vəsiqəsi spelling does not match the Electricity contract file, so Ministry of Energy sends the applicant back.",
+        "Gas connection slots in Baku fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Outage complaint was issued without the stamp Ministry of Energy requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original şəxsiyyət vəsiqəsi. Ministry of Energy will not open a Electricity contract file from a phone photo alone.",
+        "Keep the stamped receipt for Gas connection with the şəxsiyyət vəsiqəsi until Ministry of Energy marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Electricity contract",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Electricity contract",
+              "body": "Energy covers electricity and gas contracts for households and the state energy companies. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the şəxsiyyət vəsiqəsi to the form",
+              "body": "The name and number on the şəxsiyyət vəsiqəsi must match the Electricity contract form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Electricity contract receipt before you leave Baku. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-agriculture",
+      "name": "Ministry of Agriculture",
+      "description": "Agriculture covers farm registration, subsidies, and veterinary papers. Residents open the file in Baku and must show the şəxsiyyət vəsiqəsi.",
+      "icon": "Wheat",
+      "accent": "#3F6212",
+      "services": [
+        {
+          "name": "Farmer subsidy",
+          "description": "Farmer subsidy is filed with Ministry of Agriculture. Agriculture covers farm registration, subsidies, and veterinary papers. Residents open the file in Baku and must show the şəxsiyyət vəsiqəsi."
+        },
+        {
+          "name": "Veterinary certificate",
+          "description": "Veterinary certificate is filed with Ministry of Agriculture. Agriculture covers farm registration, subsidies, and veterinary papers. Residents open the file in Baku and must show the şəxsiyyət vəsiqəsi."
+        },
+        {
+          "name": "Land-use for farming",
+          "description": "Land-use for farming is filed with Ministry of Agriculture. Agriculture covers farm registration, subsidies, and veterinary papers. Residents open the file in Baku and must show the şəxsiyyət vəsiqəsi."
+        }
+      ],
+      "commonIssues": [
+        "The şəxsiyyət vəsiqəsi spelling does not match the Farmer subsidy file, so Ministry of Agriculture sends the applicant back.",
+        "Veterinary certificate slots in Baku fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Land-use for farming was issued without the stamp Ministry of Agriculture requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original şəxsiyyət vəsiqəsi. Ministry of Agriculture will not open a Farmer subsidy file from a phone photo alone.",
+        "Keep the stamped receipt for Veterinary certificate with the şəxsiyyət vəsiqəsi until Ministry of Agriculture marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Farmer subsidy",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Farmer subsidy",
+              "body": "Agriculture covers farm registration, subsidies, and veterinary papers. Residents open the file in Baku and must show the şəxsiyyət vəsiqəsi. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the şəxsiyyət vəsiqəsi to the form",
+              "body": "The name and number on the şəxsiyyət vəsiqəsi must match the Farmer subsidy form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Farmer subsidy receipt before you leave Baku. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-justice",
+      "name": "Ministry of Justice",
+      "description": "Justice issues criminal-record extracts and registers civil-status acts with the notaries.",
+      "icon": "Scale",
+      "accent": "#334155",
+      "services": [
+        {
+          "name": "Criminal record",
+          "description": "Criminal record is filed with Ministry of Justice. Justice issues criminal-record extracts and registers civil-status acts with the notaries."
+        },
+        {
+          "name": "Civil status act",
+          "description": "Civil status act is filed with Ministry of Justice. Justice issues criminal-record extracts and registers civil-status acts with the notaries."
+        },
+        {
+          "name": "Notary copy",
+          "description": "Notary copy is filed with Ministry of Justice. Justice issues criminal-record extracts and registers civil-status acts with the notaries."
+        }
+      ],
+      "commonIssues": [
+        "The şəxsiyyət vəsiqəsi spelling does not match the Criminal record file, so Ministry of Justice sends the applicant back.",
+        "Civil status act slots in Baku fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Notary copy was issued without the stamp Ministry of Justice requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original şəxsiyyət vəsiqəsi. Ministry of Justice will not open a Criminal record file from a phone photo alone.",
+        "Keep the stamped receipt for Civil status act with the şəxsiyyət vəsiqəsi until Ministry of Justice marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Criminal record",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Criminal record",
+              "body": "Justice issues criminal-record extracts and registers civil-status acts with the notaries. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the şəxsiyyət vəsiqəsi to the form",
+              "body": "The name and number on the şəxsiyyət vəsiqəsi must match the Criminal record form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Criminal record receipt before you leave Baku. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-foreign-affairs",
+      "name": "Ministry of Foreign Affairs",
+      "description": "Foreign affairs handles consular registration and documents for use abroad. Residents open the file in Baku and must show the şəxsiyyət vəsiqəsi.",
+      "icon": "Globe",
+      "accent": "#1E3A8A",
+      "services": [
+        {
+          "name": "Consular registration",
+          "description": "Consular registration is filed with Ministry of Foreign Affairs. Foreign affairs handles consular registration and documents for use abroad. Residents open the file in Baku and must show the şəxsiyyət vəsiqəsi."
+        },
+        {
+          "name": "Document legalisation",
+          "description": "Document legalisation is filed with Ministry of Foreign Affairs. Foreign affairs handles consular registration and documents for use abroad. Residents open the file in Baku and must show the şəxsiyyət vəsiqəsi."
+        },
+        {
+          "name": "Visa note",
+          "description": "Visa note is filed with Ministry of Foreign Affairs. Foreign affairs handles consular registration and documents for use abroad. Residents open the file in Baku and must show the şəxsiyyət vəsiqəsi."
+        }
+      ],
+      "commonIssues": [
+        "The şəxsiyyət vəsiqəsi spelling does not match the Consular registration file, so Ministry of Foreign Affairs sends the applicant back.",
+        "Document legalisation slots in Baku fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Visa note was issued without the stamp Ministry of Foreign Affairs requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original şəxsiyyət vəsiqəsi. Ministry of Foreign Affairs will not open a Consular registration file from a phone photo alone.",
+        "Keep the stamped receipt for Document legalisation with the şəxsiyyət vəsiqəsi until Ministry of Foreign Affairs marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Consular registration",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Consular registration",
+              "body": "Foreign affairs handles consular registration and documents for use abroad. Residents open the file in Baku and must show the şəxsiyyət vəsiqəsi. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the şəxsiyyət vəsiqəsi to the form",
+              "body": "The name and number on the şəxsiyyət vəsiqəsi must match the Consular registration form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Consular registration receipt before you leave Baku. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-emergency-situations",
+      "name": "Ministry of Emergency Situations",
+      "description": "Emergency situations is a full ministry, with rescue services and disaster files.",
+      "icon": "Shield",
+      "accent": "#B91C1C",
+      "services": [
+        {
+          "name": "Disaster compensation",
+          "description": "Disaster compensation is filed with Ministry of Emergency Situations. Emergency situations is a full ministry, with rescue services and disaster files."
+        },
+        {
+          "name": "Rescue report",
+          "description": "Rescue report is filed with Ministry of Emergency Situations. Emergency situations is a full ministry, with rescue services and disaster files."
+        },
+        {
+          "name": "Fire-safety certificate",
+          "description": "Fire-safety certificate is filed with Ministry of Emergency Situations. Emergency situations is a full ministry, with rescue services and disaster files."
+        }
+      ],
+      "commonIssues": [
+        "The şəxsiyyət vəsiqəsi spelling does not match the Disaster compensation file, so Ministry of Emergency Situations sends the applicant back.",
+        "Rescue report slots in Baku fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Fire-safety certificate was issued without the stamp Ministry of Emergency Situations requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original şəxsiyyət vəsiqəsi. Ministry of Emergency Situations will not open a Disaster compensation file from a phone photo alone.",
+        "Keep the stamped receipt for Rescue report with the şəxsiyyət vəsiqəsi until Ministry of Emergency Situations marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Disaster compensation",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Disaster compensation",
+              "body": "Emergency situations is a full ministry, with rescue services and disaster files. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the şəxsiyyət vəsiqəsi to the form",
+              "body": "The name and number on the şəxsiyyət vəsiqəsi must match the Disaster compensation form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Disaster compensation receipt before you leave Baku. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-ecology-and-natural-resources",
+      "name": "Ministry of Ecology and Natural Resources",
+      "description": "Ecology and natural resources issue environmental permits and cover forests and water.",
+      "icon": "Trees",
+      "accent": "#166534",
+      "services": [
+        {
+          "name": "Environmental permit",
+          "description": "Environmental permit is filed with Ministry of Ecology and Natural Resources. Ecology and natural resources issue environmental permits and cover forests and water."
+        },
+        {
+          "name": "Forest use permit",
+          "description": "Forest use permit is filed with Ministry of Ecology and Natural Resources. Ecology and natural resources issue environmental permits and cover forests and water."
+        },
+        {
+          "name": "Water use note",
+          "description": "Water use note is filed with Ministry of Ecology and Natural Resources. Ecology and natural resources issue environmental permits and cover forests and water."
+        }
+      ],
+      "commonIssues": [
+        "The şəxsiyyət vəsiqəsi spelling does not match the Environmental permit file, so Ministry of Ecology and Natural Resources sends the applicant back.",
+        "Forest use permit slots in Baku fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Water use note was issued without the stamp Ministry of Ecology and Natural Resources requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original şəxsiyyət vəsiqəsi. Ministry of Ecology and Natural Resources will not open a Environmental permit file from a phone photo alone.",
+        "Keep the stamped receipt for Forest use permit with the şəxsiyyət vəsiqəsi until Ministry of Ecology and Natural Resources marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Environmental permit",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Environmental permit",
+              "body": "Ecology and natural resources issue environmental permits and cover forests and water. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the şəxsiyyət vəsiqəsi to the form",
+              "body": "The name and number on the şəxsiyyət vəsiqəsi must match the Environmental permit form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Environmental permit receipt before you leave Baku. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-defence",
+      "name": "Ministry of Defence",
+      "description": "The ministry of defense handles military service papers. Defence industry is a different minister.",
+      "icon": "Shield",
+      "accent": "#44403C",
+      "services": [
+        {
+          "name": "Military service card",
+          "description": "Military service card is filed with Ministry of Defence. The ministry of defense handles military service papers. Defence industry is a different minister."
+        },
+        {
+          "name": "Defence clearance",
+          "description": "Defence clearance is filed with Ministry of Defence. The ministry of defense handles military service papers. Defence industry is a different minister."
+        },
+        {
+          "name": "Veteran note",
+          "description": "Veteran note is filed with Ministry of Defence. The ministry of defense handles military service papers. Defence industry is a different minister."
+        }
+      ],
+      "commonIssues": [
+        "The şəxsiyyət vəsiqəsi spelling does not match the Military service card file, so Ministry of Defence sends the applicant back.",
+        "Defence clearance slots in Baku fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Veteran note was issued without the stamp Ministry of Defence requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original şəxsiyyət vəsiqəsi. Ministry of Defence will not open a Military service card file from a phone photo alone.",
+        "Keep the stamped receipt for Defence clearance with the şəxsiyyət vəsiqəsi until Ministry of Defence marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Military service card",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Military service card",
+              "body": "The ministry of defense handles military service papers. Defence industry is a different minister. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the şəxsiyyət vəsiqəsi to the form",
+              "body": "The name and number on the şəxsiyyət vəsiqəsi must match the Military service card form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Military service card receipt before you leave Baku. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-defense-industry",
+      "name": "Ministry of Defense Industry",
+      "description": "Defence industry is a separate ministry for arms plants. It is not the armed-forces ministry.",
+      "icon": "Factory",
+      "accent": "#57534E",
+      "services": [
+        {
+          "name": "Plant pass query",
+          "description": "Plant pass query is filed with Ministry of Defense Industry. Defence industry is a separate ministry for arms plants. It is not the armed-forces ministry."
+        },
+        {
+          "name": "Defence-industry supplier file",
+          "description": "Defence-industry supplier file is filed with Ministry of Defense Industry. Defence industry is a separate ministry for arms plants. It is not the armed-forces ministry."
+        },
+        {
+          "name": "Export licence pointer",
+          "description": "Export licence pointer is filed with Ministry of Defense Industry. Defence industry is a separate ministry for arms plants. It is not the armed-forces ministry."
+        }
+      ],
+      "commonIssues": [
+        "The şəxsiyyət vəsiqəsi spelling does not match the Plant pass query file, so Ministry of Defense Industry sends the applicant back.",
+        "Defence-industry supplier file slots in Baku fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Export licence pointer was issued without the stamp Ministry of Defense Industry requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original şəxsiyyət vəsiqəsi. Ministry of Defense Industry will not open a Plant pass query file from a phone photo alone.",
+        "Keep the stamped receipt for Defence-industry supplier file with the şəxsiyyət vəsiqəsi until Ministry of Defense Industry marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Plant pass query",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Plant pass query",
+              "body": "Defence industry is a separate ministry for arms plants. It is not the armed-forces ministry. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the şəxsiyyət vəsiqəsi to the form",
+              "body": "The name and number on the şəxsiyyət vəsiqəsi must match the Plant pass query form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Plant pass query receipt before you leave Baku. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-culture",
+      "name": "Ministry of Culture",
+      "description": "Culture licenses heritage sites and cultural events. Residents open the file in Baku and must show the şəxsiyyət vəsiqəsi.",
+      "icon": "Landmark",
+      "accent": "#7C2D12",
+      "services": [
+        {
+          "name": "Heritage permit",
+          "description": "Heritage permit is filed with Ministry of Culture. Culture licenses heritage sites and cultural events. Residents open the file in Baku and must show the şəxsiyyət vəsiqəsi."
+        },
+        {
+          "name": "Cultural event licence",
+          "description": "Cultural event licence is filed with Ministry of Culture. Culture licenses heritage sites and cultural events. Residents open the file in Baku and must show the şəxsiyyət vəsiqəsi."
+        },
+        {
+          "name": "Artist file",
+          "description": "Artist file is filed with Ministry of Culture. Culture licenses heritage sites and cultural events. Residents open the file in Baku and must show the şəxsiyyət vəsiqəsi."
+        }
+      ],
+      "commonIssues": [
+        "The şəxsiyyət vəsiqəsi spelling does not match the Heritage permit file, so Ministry of Culture sends the applicant back.",
+        "Cultural event licence slots in Baku fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Artist file was issued without the stamp Ministry of Culture requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original şəxsiyyət vəsiqəsi. Ministry of Culture will not open a Heritage permit file from a phone photo alone.",
+        "Keep the stamped receipt for Cultural event licence with the şəxsiyyət vəsiqəsi until Ministry of Culture marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Heritage permit",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Heritage permit",
+              "body": "Culture licenses heritage sites and cultural events. Residents open the file in Baku and must show the şəxsiyyət vəsiqəsi. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the şəxsiyyət vəsiqəsi to the form",
+              "body": "The name and number on the şəxsiyyət vəsiqəsi must match the Heritage permit form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Heritage permit receipt before you leave Baku. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-youth-and-sports",
+      "name": "Ministry of Youth and Sports",
+      "description": "Youth and sports recognize federations and youth programmes. Residents open the file in Baku and must show the şəxsiyyət vəsiqəsi.",
+      "icon": "Users",
+      "accent": "#166534",
+      "services": [
+        {
+          "name": "Federation recognition",
+          "description": "Federation recognition is filed with Ministry of Youth and Sports. Youth and sports recognize federations and youth programmes. Residents open the file in Baku and must show the şəxsiyyət vəsiqəsi."
+        },
+        {
+          "name": "Youth programme",
+          "description": "Youth programme is filed with Ministry of Youth and Sports. Youth and sports recognize federations and youth programmes. Residents open the file in Baku and must show the şəxsiyyət vəsiqəsi."
+        },
+        {
+          "name": "Sports event permit",
+          "description": "Sports event permit is filed with Ministry of Youth and Sports. Youth and sports recognize federations and youth programmes. Residents open the file in Baku and must show the şəxsiyyət vəsiqəsi."
+        }
+      ],
+      "commonIssues": [
+        "The şəxsiyyət vəsiqəsi spelling does not match the Federation recognition file, so Ministry of Youth and Sports sends the applicant back.",
+        "Youth programme slots in Baku fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Sports event permit was issued without the stamp Ministry of Youth and Sports requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original şəxsiyyət vəsiqəsi. Ministry of Youth and Sports will not open a Federation recognition file from a phone photo alone.",
+        "Keep the stamped receipt for Youth programme with the şəxsiyyət vəsiqəsi until Ministry of Youth and Sports marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Federation recognition",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Federation recognition",
+              "body": "Youth and sports recognize federations and youth programmes. Residents open the file in Baku and must show the şəxsiyyət vəsiqəsi. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the şəxsiyyət vəsiqəsi to the form",
+              "body": "The name and number on the şəxsiyyət vəsiqəsi must match the Federation recognition form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Federation recognition receipt before you leave Baku. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
